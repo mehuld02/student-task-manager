@@ -31,7 +31,7 @@ This was fixed by re-fetching tasks from the backend after every operation and u
 
 # 5. Future Improvements
 
-- If I had two more days, I would:
+ If I had two more days, I would:
 
 - Add task completion functionality
 
