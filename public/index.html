@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Task Manager</h1>
+
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Enter your task...">
+     <button onclick="addTask()" class="add-btn">
+  <svg width="16" height="16" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"/>
+  </svg>
+  <span>Add</span>
+</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
